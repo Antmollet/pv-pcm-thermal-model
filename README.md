@@ -13,7 +13,7 @@ The method, the assumptions and the results are explained in the article: `artic
 | `article.pdf` | Research article |
 | `pcm_mono_si.py` | Monocrystalline silicon module |
 | `pcm_cigs.py` | CIGS thin-film module (glass-glass) |
-| `data_2025/` | One year of measured time series in Metz (2025, 10 s step): irradiance, ambient temperature, wind speed and module temperatures |
+| `data_2025/` | One year of measured time series in Metz (10 s step): irradiance, ambient temperature, wind speed and module temperatures |
 | `archive/v0_explicit_euler.py` | First version (explicit Euler), replaced by an implicit scheme for stability and computation time |
 
 ## Notes
