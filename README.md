@@ -13,10 +13,10 @@ The method, the assumptions and the results are explained in the article: `artic
 | `article.pdf` | Research article |
 | `pcm_mono_si.py` | Monocrystalline silicon module |
 | `pcm_cigs.py` | CIGS thin-film module (glass-glass) |
-| `data_2025/` | One year of measured time series in Metz (10 s step): irradiance, ambient temperature, wind speed and module temperatures |
 | `archive/v0_explicit_euler.py` | First version (explicit Euler), replaced by an implicit scheme for stability and computation time |
 
 ## Notes
 
+- The Metz measurement data (one year of time series at a 10 s step: irradiance, ambient temperature, wind speed and module temperatures) are not included in this repository.
 - The Atlanta weather data are downloaded from NASA POWER (internet connection required).
 - Computation time: about 45 minutes per script, due to the size of the dataset (one year at a 10 s time step).
